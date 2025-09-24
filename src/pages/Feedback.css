@@ -1,0 +1,97 @@
+body, .feedback-page-bg {
+  background: #101010;
+  margin: 0;
+  padding: 0;
+}
+
+.feedback-container {
+  background: #181818;
+  max-width: 1200px;
+  margin: 50px auto 80px auto;
+  border-radius: 12px;
+  box-shadow: 0 4px 36px rgba(0,0,0,0.28);
+  padding: 42px 0 56px 0;
+  font-family: 'Arial', sans-serif;
+}
+
+.feedback-container h2 {
+  text-align: center;
+  color: #d62424;
+  font-family: 'Cinzel', serif;
+  font-weight: 700;
+  font-size: 2.5rem;
+  letter-spacing: 2px;
+  margin-bottom: 34px;
+}
+
+/* Feedback list grid styling */
+.feedback-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 38px 38px;
+  max-width: 980px;
+  margin: 0 auto;
+  padding-bottom: 16px;
+}
+
+/* Each feedback card */
+.feedback-item {
+  position: relative;
+  background: #101010;
+  padding: 48px 38px 36px 70px;
+  border-radius: 10px;
+  min-height: 180px;
+  color: #ffffff;
+  font-size: 1.15rem;
+  text-align: center;
+  border: 1px solid #252525;
+  box-shadow: 0 1px 8px rgba(0,0,0,0.10);
+}
+
+.feedback-item::before {
+  content: "“";
+  font-family: serif;
+  font-size: 5rem;
+  font-weight: 700;
+  color: #ffffff;
+  position: absolute;
+  top: 14px;
+  left: 22px;
+  user-select: none;
+  pointer-events: none;
+  z-index: 0;
+  opacity: 0.8;
+}
+
+.feedback-item p,
+.feedback-item strong,
+.feedback-item em {
+  position: relative;
+  z-index: 1;
+  margin: 0;
+  white-space: pre-line;
+}
+
+.feedback-item strong {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 1.16em;
+  color: #d62424;
+}
+
+.feedback-item em {
+  color: #ffffff;
+  font-size: 0.98em;
+  margin-bottom: 8px;
+}
+
+@media (max-width: 800px) {
+  .feedback-list {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    max-width: 90vw;
+  }
+  .feedback-container {
+    padding: 20px 0 20px 0;
+  }
+}

@@ -1,0 +1,147 @@
+/* Admin container */
+.admin-container {
+  padding: 20px;
+  background-color: #000000; /* Black background */
+  color: #ffffff; /* White text */
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  min-height: 100vh;
+}
+
+/* Heading */
+.admin-container h2 {
+  color: #d4af37; /* Gold color */
+  margin-bottom: 20px;
+  font-weight: bold;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+/* Table Styling */
+.admin-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #121212; /* Slightly lighter black */
+  box-shadow: 0 0 10px #d4af37aa; /* subtle gold glow */
+}
+
+.admin-table th,
+.admin-table td {
+  padding: 12px 15px;
+  border: 1px solid #333333;
+  text-align: left;
+  color: #ffffff;
+  font-size: 14px;
+}
+
+.admin-table th {
+  background-color: #d4af37; /* Gold header */
+  color: #000000; /* Black text for contrast */
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+/* Table row hover */
+.admin-table tbody tr:hover {
+  background-color: #333333;
+}
+
+/* Buttons */
+.btn {
+  padding: 6px 12px;
+  margin-right: 5px;
+  border: none;
+  border-radius: 20px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  color: #000000;
+}
+
+/* Confirm button: gold background */
+.btn.confirm {
+  background-color: #d4af37;
+}
+
+.btn.confirm:hover {
+  background-color: #b8932f;
+}
+
+/* Edit button: white background */
+.btn.edit {
+  background-color: #ffffff;
+  color: #000000;
+}
+
+.btn.edit:hover {
+  background-color: #e6e6e6;
+}
+
+/* Save button: gold background */
+.btn.save {
+  background-color: #d4af37;
+}
+
+.btn.save:hover {
+  background-color: #b8932f;
+}
+
+/* Cancel button: dark gray background */
+.btn.cancel {
+  background-color: #444444;
+  color: #ffffff;
+}
+
+.btn.cancel:hover {
+  background-color: #666666;
+}
+
+/* Delete button: red background with white text */
+.btn.delete {
+  background-color: #cc0000;
+  color: #ffffff;
+}
+
+.btn.delete:hover {
+  background-color: #990000;
+}
+
+/* Input & Select in edit mode */
+input[type="text"],
+input[type="tel"],
+input[type="number"],
+input[type="date"],
+select,
+textarea {
+  padding: 6px 10px;
+  border-radius: 8px;
+  border: 1px solid #d4af37;
+  background-color: #222222;
+  color: #ffffff;
+  font-size: 14px;
+  width: 100%;
+  box-sizing: border-box;
+  transition: border-color 0.3s ease;
+}
+
+input[type="text"]:focus,
+input[type="tel"]:focus,
+input[type="number"]:focus,
+input[type="date"]:focus,
+select:focus,
+textarea:focus {
+  border-color: #b8932f;
+  outline: none;
+}
+
+/* Responsive for smaller screens */
+@media (max-width: 768px) {
+  .admin-table th,
+  .admin-table td {
+    font-size: 12px;
+    padding: 8px;
+  }
+  .btn {
+    padding: 5px 10px;
+    font-size: 12px;
+  }
+}
